@@ -17,6 +17,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.jetbrains.compose.ui.tooling.preview.Preview
+import org.logcode.lifeline.ui.components.OverlappingLogos
 import org.logcode.lifeline.ui.theme.Grey100
 import org.logcode.lifeline.ui.theme.Grey80
 
@@ -35,12 +36,14 @@ fun App() {
                 .fillMaxSize(),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Spacer(modifier = Modifier.height(16.dp))
+            Spacer(modifier = Modifier.height(22.dp))
             Text(
-                "LifeLine", fontSize = 32.sp, fontWeight = FontWeight.W500,
+                "SubLine", fontSize = 32.sp, fontWeight = FontWeight.W500,
                 color = Color.White,
             )
-
+            Spacer(modifier = Modifier.height(22.dp))
+            OverlappingLogos()
         }
     }
 }
+
