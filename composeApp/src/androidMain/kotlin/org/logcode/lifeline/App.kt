@@ -43,6 +43,10 @@ fun App() {
             )
             Spacer(modifier = Modifier.height(22.dp))
             OverlappingLogos()
+            Spacer(modifier = Modifier.height(202.dp))
+            Spacer(modifier = Modifier.height(202.dp))
+            Spacer(modifier = Modifier.height(202.dp))
+            Spacer(modifier = Modifier.height(202.dp))
         }
     }
 }
